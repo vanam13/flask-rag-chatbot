@@ -1,0 +1,4 @@
+This is a sample document for testing the new Google Gemini RAG chatbot.
+The flask web architecture relies on Langchain and ChromaDB.
+When a user uploads a file, it is chunked and stored in the vector database.
+We are currently using the gemini-1.5-flash model for generating answers.

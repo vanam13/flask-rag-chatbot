@@ -1,0 +1,30 @@
+models/gemini-2.5-flash : Stable version of Gemini 2.5 Flash, our mid-size multimodal model that supports up to 1 million tokens, released in June of 2025.
+models/gemini-2.5-pro : Stable release (June 17th, 2025) of Gemini 2.5 Pro
+models/gemini-2.0-flash : Gemini 2.0 Flash
+models/gemini-2.0-flash-001 : Stable version of Gemini 2.0 Flash, our fast and versatile multimodal model for scaling across diverse tasks, released in January of 2025.
+models/gemini-2.0-flash-exp-image-generation : Gemini 2.0 Flash (Image Generation) Experimental
+models/gemini-2.0-flash-lite-001 : Stable version of Gemini 2.0 Flash-Lite
+models/gemini-2.0-flash-lite : Gemini 2.0 Flash-Lite
+models/gemini-2.5-flash-preview-tts : Gemini 2.5 Flash Preview TTS
+models/gemini-2.5-pro-preview-tts : Gemini 2.5 Pro Preview TTS
+models/gemma-3-1b-it : 
+models/gemma-3-4b-it : 
+models/gemma-3-12b-it : 
+models/gemma-3-27b-it : 
+models/gemma-3n-e4b-it : 
+models/gemma-3n-e2b-it : 
+models/gemini-flash-latest : Latest release of Gemini Flash
+models/gemini-flash-lite-latest : Latest release of Gemini Flash-Lite
+models/gemini-pro-latest : Latest release of Gemini Pro
+models/gemini-2.5-flash-lite : Stable version of Gemini 2.5 Flash-Lite, released in July of 2025
+models/gemini-2.5-flash-image : Gemini 2.5 Flash Preview Image
+models/gemini-2.5-flash-lite-preview-09-2025 : Preview release (Septempber 25th, 2025) of Gemini 2.5 Flash-Lite
+models/gemini-3-pro-preview : Gemini 3 Pro Preview
+models/gemini-3-flash-preview : Gemini 3 Flash Preview
+models/gemini-3.1-pro-preview : Gemini 3.1 Pro Preview
+models/gemini-3.1-pro-preview-customtools : Gemini 3.1 Pro Preview optimized for custom tool usage
+models/gemini-3-pro-image-preview : Gemini 3 Pro Image Preview
+models/nano-banana-pro-preview : Gemini 3 Pro Image Preview
+models/gemini-robotics-er-1.5-preview : Gemini Robotics-ER 1.5 Preview
+models/gemini-2.5-computer-use-preview-10-2025 : Gemini 2.5 Computer Use Preview 10-2025
+models/deep-research-pro-preview-12-2025 : Preview release (December 12th, 2025) of Deep Research Pro

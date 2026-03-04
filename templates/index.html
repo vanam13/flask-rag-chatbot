@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Document Chat Assistant</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <!-- Load phosphor icons for UI -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar for Document Uploads -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2><i class="ph ph-books"></i> Knowledge Base</h2>
+                <p>Upload documents to give the AI context.</p>
+            </div>
+            
+            <div class="upload-area" id="drop-zone">
+                <i class="ph ph-upload-simple upload-icon"></i>
+                <p class="upload-text">Drag & drop or click to upload</p>
+                <p class="upload-hint">Supported: PDF, TXT</p>
+                <input type="file" id="file-input" accept=".pdf,.txt" hidden>
+            </div>
+
+            <div class="status-message" id="upload-status" style="display: none;"></div>
+            
+            <div class="document-list" id="document-list">
+                <h3>Uploaded Documents</h3>
+                <ul id="doc-items">
+                    <!-- Javascript will append items here -->
+                    <li class="empty-state">No documents uploaded yet.</li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-container">
+            <header class="chat-header">
+                <div class="ai-avatar">
+                   <i class="ph-fill ph-robot"></i>
+                </div>
+                <div>
+                    <h1>AI Assistant</h1>
+                    <span class="status-indicator">Ready to help</span>
+                </div>
+            </header>
+
+            <div class="chat-history" id="chat-history">
+                <!-- Greeting message -->
+                <div class="message ai-message">
+                    <div class="message-content">
+                        Hello! I am your document-aware AI assistant. Upload some files on the left and ask me anything about them!
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <form id="chat-form" class="input-form">
+                    <input type="text" id="chat-input" placeholder="Ask a question about your documents..." autocomplete="off" required>
+                    <button type="submit" id="send-button" title="Send message">
+                        <i class="ph-bold ph-paper-plane-right"></i>
+                    </button>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <!-- Add marked.js for markdown rendering of AI responses -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
